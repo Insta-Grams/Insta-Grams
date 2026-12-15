@@ -12,7 +12,7 @@
 - [ ] Funktionen är testad och godkänd.
 - [ ] Koden är integrerad i projektets gemensamma kodbas.
 
-- [ ] ## Definition of Done - Fota ingredienser
+## Definition of Done - Fota ingredienser
 
 - [ ] Användaren kan öppna mobilens kamera via appen.
 - [ ] Användaren kan fotografera sina ingredienser.
@@ -26,7 +26,7 @@
 - [ ] Funktionen är testad och godkänd.
 - [ ] Koden är integrerad i projektets gemensamma kodbas.
 
-- [ ] ## Definition of Done - Meny
+## Definition of Done - Meny
 
 - [ ] Användaren kan öppna och stänga menyn.
 - [ ] Menyn innehåller relevanta navigationsalternativ.
@@ -38,7 +38,7 @@
 - [ ] Funktionen är testad och godkänd.
 - [ ] Koden är integrerad i projektets gemensamma kodbas.
 
-- [ ] ## Definition of Done - AI Analysera bilder
+## Definition of Done - AI Analysera bilder
 
 - [ ] Appen kan skicka en bild till AI-tjänsten för analys.
 - [ ] AI-tjänsten kan identifiera ingredienser på bilden.
@@ -52,7 +52,7 @@
 - [ ] Funktionen är testad och godkänd.
 - [ ] Koden är integrerad i projektets gemensamma kodbas.
 
-- [ ] ## Definition of Done - Ladda upp bild
+## Definition of Done - Ladda upp bild
 
 - [ ] Användaren kan välja en befintlig bild från mobilens bildgalleri.
 - [ ] Appen hanterar godkända bildformat.
@@ -67,7 +67,7 @@
 - [ ] Funktionen är testad och godkänd.
 - [ ] Koden är integrerad i projektets gemensamma kodbas.
 
-- [ ] ## Definition of Done - Förhandsgranska bild
+## Definition of Done - Förhandsgranska bild
 
 - [ ] Användaren kan förhandsgranska en fotograferad eller uppladdad bild.
 - [ ] Bilden visas med korrekta proportioner.
@@ -81,7 +81,7 @@
 - [ ] Funktionen är testad och godkänd.
 - [ ] Koden är integrerad i projektets gemensamma kodbas.
 
-- [ ] ## Definition of Done - Verifera innehåll
+## Definition of Done - Verifera innehåll
 
 - [ ] Identifierade ingredienser från AI-analysen visas i en lista.
 - [ ] Användaren kan granska samtliga identifierade ingredienser.
@@ -94,7 +94,7 @@
 - [ ] Funktionen är testad och godkänd.
 - [ ] Koden är integrerad i projektets gemensamma kodbas.
 
-- [ ] ## Definition of Done - Startsida
+## Definition of Done - Startsida
 
 - [ ] Startsidan visas korrekt när användaren kommer in i appen.
 - [ ] Appens namn och visuella identitet visas.
@@ -108,7 +108,7 @@
 - [ ] Funktionen är testad och godkänd.
 - [ ] Koden är integrerad i projektets gemensamma kodbas.
 
-- [ ] ## Definition of Done - Korrigera innehåll
+## Definition of Done - Korrigera innehåll
 
 - [ ] Användaren kan redigera felaktigt identifierade ingredienser.
 - [ ] Användaren kan ta bort felaktigt identifierade ingredienser.
@@ -122,4 +122,3 @@
 - [ ] Funktionen är testad och godkänd.
 - [ ] Koden är integrerad i projektets gemensamma kodbas.
 
-- [ ] 
