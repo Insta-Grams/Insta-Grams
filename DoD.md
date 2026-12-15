@@ -1,6 +1,6 @@
 ## Definition of Done - Skapa ett nytt konto via appen med email
 
-- [] Användaren kan registrera ett konto med e-postadress och lösenord.
+-  Användaren kan registrera ett konto med e-postadress och lösenord.
 - [ ] E-postadressen valideras.
 - [ ] Lösenordet uppfyller säkerhetskraven.
 - [ ] Redan registrerade e-postadresser hanteras korrekt.
