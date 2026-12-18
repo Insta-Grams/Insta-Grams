@@ -1,3 +1,4 @@
+Fredrik, Simon, Kim, Robin.W ,Talha
 # 🍳 Insta-Grams
 
 **Snap it. Scan it. Cook it.**
